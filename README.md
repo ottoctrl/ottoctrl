@@ -18,5 +18,10 @@ Four zero-dependency single-file HTML/JS/WebGL2 physics labs (**411 KB total, no
 
 ![KINETIC-02 Live WebGL2 Demo](https://raw.githubusercontent.com/ottoctrl/biped-dynamics-playground/main/docs/screenshots/kinetic-studio-demo.gif)
 
-### 3. [Velo](https://github.com/ottoctrl/velo)
+### 3. [G1 Super PSM](https://github.com/ottoctrl/g1-super-psm)
+World-model-trained 50 Hz ONNX velocity controller with Predictive Style Matching (PSM) for the 29-DoF Unitree G1 in MuJoCo — complete with pretrained weights, synchronized dual-view replays, and CPU showcase runner.
+
+![G1 Super PSM synchronized gait cycles](https://raw.githubusercontent.com/ottoctrl/g1-super-psm/main/media/stride.gif)
+
+### 4. [Velo](https://github.com/ottoctrl/velo)
 Native Ubuntu X11 `Win+V` clipboard & screenshot vault aligned with Windows 11 single-click auto-paste (`libXtst`), with an inline engineering calculator, `{{var}}` snippet templates, and floating scratchpad.
